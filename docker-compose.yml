@@ -13,7 +13,7 @@ services:
     build:
       context: .
       args:
-        DSH_VERSION: ${DSH_VERSION:-0.3.0-rc.4}
+        DSH_VERSION: ${DSH_VERSION:-0.3.0-rc.5}
     container_name: dsh-web
     restart: unless-stopped
     ports:
